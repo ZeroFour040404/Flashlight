@@ -1,0 +1,175 @@
+/* --------------------- */
+/* GLOBAL LAYOUT         */
+/* --------------------- */
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: hsla(0, 0%, 0%, 0.85);
+    margin: 0;
+    padding: 100px;
+}
+
+/* Flashlight container */
+.flashlight {
+    display: flex;
+    position: relative;
+}
+
+/* --------------------- */
+/* FLASHLIGHT SHAPES     */
+/* --------------------- */
+
+.rectangle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: hsl(0, 0%, 39%);
+    width: 250px;
+    height: 30px;
+    margin-top: 34px;
+    z-index: 3;
+}
+
+#t1 {
+    clip-path: polygon(0 35%, 100% 0, 100% 100%, 0 65%);
+    background: black;
+    height: 98px;
+    width: 70px;
+    z-index: 3;
+}
+
+#t2 {
+    clip-path: polygon(0 0, 100% 35%, 100% 65%, 0 100%);
+    background: black;
+    height: 98px;
+    width: 70px;
+    z-index: 3;
+}
+
+.verticalRectangle {
+    background: rgb(77, 77, 77);
+    height: 98px;
+    width: 20px;
+    z-index: 3;
+}
+
+/* --------------------- */
+/* LIGHT BEAMS           */
+/* --------------------- */
+
+#l1, #l2 {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.1);
+    opacity: 0.5;
+    pointer-events: none;
+    margin-left: 10px;
+    margin-top: 364px;
+    z-index: 1;
+}
+
+/* Top flashlight beam */
+#l1 {
+    clip-path: polygon(0 35%, 100% 0, 100% 100%, 0 65%);
+    width: 800px;
+    height: 330px;
+    top: -140px;
+    left: 430px;
+}
+
+/* Bottom flashlight beam */
+#l2 {
+    clip-path: polygon(0 0, 100% 35%, 100% 65%, 0 100%);
+    width: 800px;
+    height: 330px;
+    top: -140px;
+    left: 271px;
+}
+
+/* --------------------- */
+/* PANE COLOR STRIPS     */
+/* --------------------- */
+
+.pane {
+    width: 30px;
+    height: 400px;
+    opacity: 0.5;
+    margin-top: -150px;
+    z-index: 10;
+}
+
+#p1 {
+    margin-left: 100px;
+    background: rgb(255, 0, 0);
+}
+
+#p2 {
+    margin-right: 100px;
+    background: rgb(0, 0, 255);
+}
+
+/* --------------------- */
+/* BUTTONS               */
+/* --------------------- */
+
+button {
+    height: 15px;
+    width: 40px;
+    margin: auto;
+    border: none;
+    cursor: pointer;
+}
+
+#btn1 {
+    background: hsl(0, 100%, 50%);
+}
+
+#btn2 {
+    background: blue;
+}
+
+/* --------------------- */
+/* TOGGLE / ANIMATION    */
+/* --------------------- */
+
+.hidden {
+    display: none;
+    mask-image: none; /* turn off animation mask when hidden */
+}
+
+#cont{
+    height: 100px;
+    width: 100%;
+    left: -0px;
+    top: 100px;
+    position: absolute;
+}
+pre{
+    font-family: arial;
+    color: white;
+
+}
+#con{
+    position: absolute;
+}
+#button1{
+    background-color: hsl(217, 100%, 50%);
+    height: 100px;
+    width: 200px;
+    position: absolute;
+    top: 400px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2em;
+    text-decoration: none;
+    left: 600px;
+}
+#button1:hover{
+    scale: 97%;
+    background-color: hsl(181, 100%, 50%);
+}
+#button1:active{
+    scale: 95%;
+    background-color: red;
+}
